@@ -1,3 +1,6 @@
+import apartmentOneCover from "../assets/images/departments/alojamiento-1/azalaportada.jpg";
+import apartmentTwoCover from "../assets/images/departments/alojamiento-2/azala2portada.jpg";
+
 import type { Apartment } from "../types/Apartment";
 
 export const apartments: Apartment[] = [
@@ -8,11 +11,12 @@ export const apartments: Apartment[] = [
     location: "San Clemente del Tuyú",
     capacity: 4,
     amenities: ["Wi-Fi", "Cocina equipada", "Televisión"],
-    mainImage: "/images/apartments/placeholder-1.jpg",
+    mainImage: apartmentOneCover,
     gallery: [],
     shortDescription:
       "Descripción breve del alojamiento. Este contenido se reemplazará más adelante.",
   },
+
   {
     id: 2,
     name: "Alojamiento 2",
@@ -20,11 +24,12 @@ export const apartments: Apartment[] = [
     location: "San Clemente del Tuyú",
     capacity: 5,
     amenities: ["Wi-Fi", "Parrilla", "Estacionamiento"],
-    mainImage: "/images/apartments/placeholder-2.jpg",
+    mainImage: apartmentTwoCover,
     gallery: [],
     shortDescription:
       "Descripción breve del alojamiento. Este contenido se reemplazará más adelante.",
   },
+
   {
     id: 3,
     name: "Alojamiento 3",
@@ -32,11 +37,12 @@ export const apartments: Apartment[] = [
     location: "San Clemente del Tuyú",
     capacity: 3,
     amenities: ["Cocina", "Patio", "Televisión"],
-    mainImage: "/images/apartments/placeholder-3.jpg",
+    mainImage: apartmentOneCover,
     gallery: [],
     shortDescription:
       "Descripción breve del alojamiento. Este contenido se reemplazará más adelante.",
   },
+
   {
     id: 4,
     name: "Alojamiento 4",
@@ -44,11 +50,12 @@ export const apartments: Apartment[] = [
     location: "San Clemente del Tuyú",
     capacity: 6,
     amenities: ["Wi-Fi", "Balcón", "Parrilla"],
-    mainImage: "/images/apartments/placeholder-4.jpg",
+    mainImage: apartmentOneCover,
     gallery: [],
     shortDescription:
       "Descripción breve del alojamiento. Este contenido se reemplazará más adelante.",
   },
+
   {
     id: 5,
     name: "Alojamiento 5",
@@ -56,7 +63,7 @@ export const apartments: Apartment[] = [
     location: "San Clemente del Tuyú",
     capacity: 4,
     amenities: ["Wi-Fi", "Cocina equipada", "Patio"],
-    mainImage: "/images/apartments/placeholder-5.jpg",
+    mainImage: apartmentOneCover,
     gallery: [],
     shortDescription:
       "Descripción breve del alojamiento. Este contenido se reemplazará más adelante.",
