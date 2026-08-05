@@ -1,0 +1,142 @@
+.apartment-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--color-white);
+  border: 1px solid rgba(47, 111, 115, 0.1);
+  border-radius: var(--border-radius-medium);
+  box-shadow: var(--shadow-small);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.apartment-card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--shadow-large);
+}
+
+.apartment-card__image-wrapper {
+  position: relative;
+  display: block;
+  height: 260px;
+  overflow: hidden;
+  background-color: var(--color-primary-light);
+}
+
+.apartment-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.apartment-card:hover .apartment-card__image {
+  transform: scale(1.05);
+}
+
+.apartment-card__badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  color: var(--color-white);
+  border-radius: 999px;
+  background-color: rgba(33, 79, 82, 0.82);
+  font-size: 0.76rem;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+}
+
+.apartment-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.apartment-card__heading {
+  margin-bottom: 14px;
+}
+
+.apartment-card__title {
+  margin-bottom: 9px;
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.apartment-card__title a {
+  color: var(--color-text);
+  transition: color var(--transition);
+}
+
+.apartment-card__title a:hover {
+  color: var(--color-primary);
+}
+
+.apartment-card__capacity {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.apartment-card__description {
+  margin-bottom: 20px;
+  color: var(--color-text-light);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.apartment-card__amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.apartment-card__amenities span {
+  padding: 7px 11px;
+  color: var(--color-primary-dark);
+  border-radius: 999px;
+  background-color: var(--color-primary-light);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.apartment-card__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin-top: auto;
+  padding: 11px 18px;
+  color: var(--color-white);
+  border-radius: 999px;
+  background-color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 800;
+  transition:
+    background-color var(--transition),
+    transform var(--transition);
+}
+
+.apartment-card__button:hover {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 560px) {
+  .apartment-card__image-wrapper {
+    height: 230px;
+  }
+
+  .apartment-card__content {
+    padding: 21px;
+  }
+}

@@ -1,0 +1,24 @@
+.home-introduction {
+    text-align: center;
+    background-color: var(--color-background);
+}
+
+.home-introduction .container {
+    max-width: 790px;
+}
+
+#alojamientos {
+    background-color: var(--color-background-alt);
+}
+
+#comentarios {
+    background-color: var(--color-white);
+}
+
+#turismo {
+    background-color: var(--color-sand-light);
+}
+
+#contacto {
+    background-color: var(--color-background);
+}

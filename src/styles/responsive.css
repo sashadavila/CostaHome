@@ -1,0 +1,27 @@
+@media (max-width: 1024px) {
+    :root {
+        --container-width: 920px;
+    }
+}
+
+@media (max-width: 768px) {
+    .button {
+        min-height: 46px;
+        padding: 11px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    section {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .section-title {
+        font-size: 1.9rem;
+    }
+
+    .section-description {
+        font-size: 1rem;
+    }
+}

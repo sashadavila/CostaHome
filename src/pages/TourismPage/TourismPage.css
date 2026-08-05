@@ -1,0 +1,128 @@
+.tourism-page {
+  padding-top: 82px;
+  background-color: var(--color-background);
+}
+
+.tourism-page__hero {
+  padding: 70px 24px 55px;
+  background-color: var(--color-sand-light);
+}
+
+.tourism-page__hero .container {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.tourism-page__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 28px;
+  color: var(--color-primary);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.tourism-page__hero h1 {
+  margin-bottom: 18px;
+  color: var(--color-text);
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.tourism-page__hero p {
+  color: var(--color-text-light);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.tourism-page__places {
+  padding: 65px 24px;
+}
+
+.tourism-page__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.tourism-page-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  overflow: hidden;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-medium);
+  box-shadow: var(--shadow-small);
+}
+
+.tourism-page-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+}
+
+.tourism-page-card__content {
+  padding: 26px;
+}
+
+.tourism-page-card__content > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  color: var(--color-primary);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.tourism-page-card h2 {
+  margin-bottom: 12px;
+  font-size: 1.45rem;
+}
+
+.tourism-page-card p {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.tourism-page-card__pending {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.78rem !important;
+}
+
+@media (max-width: 1050px) {
+  .tourism-page__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .tourism-page {
+    padding-top: 72px;
+  }
+
+  .tourism-page__hero {
+    padding: 55px 20px 45px;
+  }
+
+  .tourism-page__places {
+    padding: 50px 20px;
+  }
+
+  .tourism-page-card {
+    grid-template-columns: 1fr;
+  }
+
+  .tourism-page-card img {
+    height: 210px;
+    min-height: auto;
+  }
+}
