@@ -1,0 +1,673 @@
+.apartment-detail {
+    min-height: 100vh;
+    padding: 18px 0 65px;
+    background: #fafcfc;
+    color: #20292d;
+}
+
+/* =========================================
+   VOLVER
+========================================= */
+
+.apartment-detail__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 12px;
+    color: #68777b;
+    font-size: 0.82rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.apartment-detail__back:hover {
+    color: #20292d;
+}
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.apartment-detail__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1120px;
+    margin: 0 auto 14px;
+}
+
+.apartment-detail__heading {
+    min-width: 0;
+}
+
+.apartment-detail__eyebrow {
+    display: block;
+    margin-bottom: 5px;
+    color: #78aaa5;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.apartment-detail__title {
+    margin: 0;
+    color: #20292d;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    font-weight: 500;
+    line-height: 0.94;
+    letter-spacing: -0.055em;
+}
+
+.apartment-detail__location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 8px 0 0;
+    color: #718084;
+    font-size: 0.82rem;
+}
+
+.apartment-detail__capacity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border: 1px solid #dce6e6;
+    background: #ffffff;
+    color: #526267;
+    font-size: 0.76rem;
+}
+
+/* =========================================
+   GALERÍA
+========================================= */
+
+.apartment-gallery {
+    max-width: 1120px;
+    margin: 0 auto 25px;
+}
+
+.apartment-gallery__frame {
+    padding: 0;
+    border: 0;
+    background: #dcebea;
+}
+
+/* FOTO PRINCIPAL */
+
+.apartment-gallery__main {
+    position: relative;
+    height: 410px;
+    overflow: hidden;
+    background: #dcebea;
+}
+
+.apartment-gallery__image-button {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: #dcebea;
+    cursor: zoom-in;
+}
+
+.apartment-gallery__image-button img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    transition: none;
+}
+
+.apartment-gallery__image-button:hover img {
+    transform: none;
+}
+
+/* =========================================
+   FLECHAS
+========================================= */
+
+.apartment-gallery__arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+
+    width: 42px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 0;
+
+    background: rgba(255, 255, 255, 0.94);
+    color: #161b1d;
+
+    cursor: pointer;
+
+    transform: translateY(-50%);
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.apartment-gallery__arrow:hover {
+    background: #161b1d;
+    color: #ffffff;
+    transform: translateY(-50%);
+}
+
+.apartment-gallery__arrow--prev {
+    left: 18px;
+}
+
+.apartment-gallery__arrow--next {
+    right: 18px;
+}
+
+/* =========================================
+   CONTADOR
+========================================= */
+
+.apartment-gallery__counter {
+    position: absolute;
+    right: 16px;
+    bottom: 14px;
+    z-index: 5;
+
+    padding: 5px 9px;
+
+    background: rgba(255, 255, 255, 0.9);
+    color: #252d30;
+
+    font-size: 0.66rem;
+    letter-spacing: 0.08em;
+}
+
+/* =========================================
+   SIN "VER GALERÍA"
+========================================= */
+
+.apartment-gallery__zoom {
+    display: none;
+}
+
+/* =========================================
+   MINIATURAS
+========================================= */
+
+.apartment-gallery__thumbs {
+    display: flex;
+    gap: 5px;
+    overflow-x: auto;
+
+    padding: 6px 0 0;
+
+    scrollbar-width: none;
+}
+
+.apartment-gallery__thumbs::-webkit-scrollbar {
+    display: none;
+}
+
+.apartment-gallery__thumb {
+    flex: 0 0 76px;
+
+    width: 76px;
+    height: 50px;
+
+    padding: 0;
+    overflow: hidden;
+
+    border: 2px solid transparent;
+    border-radius: 0;
+
+    background: #dcebea;
+
+    cursor: pointer;
+
+    opacity: 0.48;
+
+    transition:
+        opacity 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.apartment-gallery__thumb:hover {
+    opacity: 0.8;
+}
+
+.apartment-gallery__thumb--active {
+    border-color: #6fa7a1;
+    opacity: 1;
+}
+
+.apartment-gallery__thumb img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* =========================================
+   CONTENIDO
+========================================= */
+
+.apartment-detail__content {
+    display: grid;
+    grid-template-columns: 0.78fr 1.22fr;
+    gap: 58px;
+
+    max-width: 1120px;
+    margin: 0 auto 45px;
+}
+
+.apartment-detail__description h2,
+.apartment-detail__amenities h2 {
+    margin: 0 0 11px;
+
+    color: #20292d;
+
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+}
+
+.apartment-detail__description p {
+    max-width: 500px;
+
+    margin: 0 0 11px;
+
+    color: #657477;
+
+    font-size: 0.86rem;
+    line-height: 1.7;
+}
+
+/* =========================================
+   COMODIDADES
+========================================= */
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 7px;
+}
+
+.amenity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    padding: 10px 11px;
+
+    border: 1px solid #e0e8e8;
+    border-radius: 0;
+
+    background: #ffffff;
+}
+
+.amenity-item__icon {
+    width: 34px;
+    height: 34px;
+
+    flex: 0 0 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #edf5f4;
+    color: #6b9f9a;
+}
+
+.amenity-item__text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    padding-top: 1px;
+}
+
+.amenity-item__text strong {
+    color: #29373b;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.amenity-item__text span {
+    color: #738084;
+    font-size: 0.68rem;
+    line-height: 1.4;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.apartment-detail__cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    max-width: 1120px;
+    margin: 0 auto;
+
+    padding: 26px 30px;
+
+    background: #edf5f4;
+    border-left: 3px solid #83b3ae;
+}
+
+.apartment-detail__cta h2 {
+    margin: 0 0 5px;
+
+    color: #20292d;
+
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.apartment-detail__cta p {
+    max-width: 520px;
+
+    margin: 0;
+
+    color: #667679;
+
+    font-size: 0.78rem;
+    line-height: 1.55;
+}
+
+.apartment-detail__whatsapp {
+    flex-shrink: 0;
+
+    padding: 11px 19px;
+
+    background: #20292d;
+    color: #ffffff;
+
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.apartment-detail__whatsapp:hover {
+    background: #111719;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   LIGHTBOX
+========================================= */
+
+.apartment-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    background: rgba(20, 27, 29, 0.96);
+}
+
+.apartment-lightbox__image {
+    max-width: 90vw;
+    max-height: 88vh;
+
+    object-fit: contain;
+}
+
+.apartment-lightbox__close {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    z-index: 3;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 0;
+
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+
+    cursor: pointer;
+}
+
+.apartment-lightbox__arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 3;
+
+    width: 44px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 0;
+
+    background: rgba(255, 255, 255, 0.92);
+    color: #171c1e;
+
+    cursor: pointer;
+
+    transform: translateY(-50%);
+}
+
+.apartment-lightbox__arrow:hover {
+    background: #ffffff;
+}
+
+.apartment-lightbox__arrow--prev {
+    left: 20px;
+}
+
+.apartment-lightbox__arrow--next {
+    right: 20px;
+}
+
+.apartment-lightbox__counter {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+
+    padding: 6px 10px;
+
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+
+    font-size: 0.68rem;
+
+    transform: translateX(-50%);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+    .apartment-detail__content {
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .apartment-detail {
+        padding: 16px 0 45px;
+    }
+
+    .apartment-detail__back {
+        margin-bottom: 13px;
+    }
+
+    .apartment-detail__header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+
+        margin-bottom: 12px;
+    }
+
+    .apartment-detail__title {
+        font-size: 3rem;
+        line-height: 0.92;
+    }
+
+    .apartment-detail__location {
+        margin-top: 6px;
+        font-size: 0.78rem;
+    }
+
+    .apartment-detail__capacity {
+        padding: 7px 10px;
+        font-size: 0.72rem;
+    }
+
+    /* GALERÍA MOBILE */
+
+    .apartment-gallery {
+        margin-bottom: 23px;
+    }
+
+    .apartment-gallery__main {
+        height: 285px;
+    }
+
+    .apartment-gallery__arrow {
+        width: 36px;
+        height: 46px;
+    }
+
+    .apartment-gallery__arrow--prev {
+        left: 8px;
+    }
+
+    .apartment-gallery__arrow--next {
+        right: 8px;
+    }
+
+    .apartment-gallery__counter {
+        right: 8px;
+        bottom: 8px;
+    }
+
+    .apartment-gallery__thumbs {
+        gap: 4px;
+        padding-top: 5px;
+    }
+
+    .apartment-gallery__thumb {
+        flex: 0 0 64px;
+        width: 64px;
+        height: 43px;
+    }
+
+    /* CONTENIDO */
+
+    .apartment-detail__content {
+        gap: 30px;
+        margin-bottom: 32px;
+    }
+
+    .apartment-detail__description h2,
+    .apartment-detail__amenities h2 {
+        font-size: 1.65rem;
+    }
+
+    .apartment-detail__description p {
+        font-size: 0.83rem;
+        line-height: 1.65;
+    }
+
+    .amenities-grid {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    /* CTA */
+
+    .apartment-detail__cta {
+        align-items: flex-start;
+        flex-direction: column;
+
+        padding: 22px 18px;
+    }
+
+    .apartment-detail__whatsapp {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* LIGHTBOX */
+
+    .apartment-lightbox {
+        padding: 12px;
+    }
+
+    .apartment-lightbox__image {
+        max-width: 94vw;
+        max-height: 78vh;
+    }
+
+    .apartment-lightbox__arrow {
+        width: 38px;
+        height: 46px;
+    }
+
+    .apartment-lightbox__arrow--prev {
+        left: 5px;
+    }
+
+    .apartment-lightbox__arrow--next {
+        right: 5px;
+    }
+
+    .apartment-lightbox__close {
+        top: 12px;
+        right: 12px;
+    }
+}

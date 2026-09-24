@@ -1,6 +1,7 @@
 import { Route, Routes } from "react-router";
 
 import ScrollToTop from "../components/ScrollToTop/ScrollToTop";
+import Navbar from "../components/Navbar/Navbar";
 import ApartmentDetail from "../pages/ApartmentDetail/ApartmentDetail";
 import Home from "../pages/Home/Home";
 import NotFound from "../pages/NotFound/NotFound";
@@ -10,6 +11,8 @@ function AppRouter() {
   return (
     <>
       <ScrollToTop />
+
+      <Navbar />
 
       <Routes>
         <Route path="/" element={<Home />} />
