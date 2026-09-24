@@ -1,46 +1,63 @@
 import type { TouristPlace } from "../types/TouristPlace";
 
+import termasMarinas from "../assets/images/tourism/termas3jpg.avif";
+import mundoMarino from "../assets/images/tourism/mundomarino.jpg";
+import pistaDeHielo from "../assets/images/tourism/pistadehielo.jpeg";
+import taperaDeLopez from "../assets/images/tourism/tapera.jfif";
+import puntaRasa from "../assets/images/tourism/puntaraza.jpg";
+
 export const touristPlaces: TouristPlace[] = [
   {
     id: 1,
     name: "Termas Marinas",
-    shortDescription: "Piscinas termales y espacios de relax.",
-    image: "/images/tourism/termas-marinas.jpg",
+    shortDescription:
+      "Piscinas termales y espacios de relax rodeados de naturaleza.",
+    image: termasMarinas,
     category: "Relax",
   },
+
   {
     id: 2,
     name: "Mundo Marino",
-    shortDescription: "Acuario y parque para disfrutar en familia.",
-    image: "/images/tourism/mundo-marino.jpg",
+    shortDescription:
+      "Una propuesta para disfrutar en familia y conocer diferentes especies marinas.",
+    image: mundoMarino,
     category: "Familia",
   },
+
   {
     id: 3,
     name: "Pista de hielo",
-    shortDescription: "Una propuesta diferente para grandes y chicos.",
-    image: "/images/tourism/pista-de-hielo.jpg",
+    shortDescription:
+      "Una propuesta diferente para divertirse durante la estadía.",
+    image: pistaDeHielo,
     category: "Diversión",
   },
+
   {
     id: 4,
     name: "Vivero Cosme Argerich",
-    shortDescription: "Bosque, senderos y naturaleza para recorrer.",
-    image: "/images/tourism/vivero-cosme-argerich.jpg",
+    shortDescription:
+      "Bosque, senderos y naturaleza para recorrer en San Clemente del Tuyú.",
+    image: mundoMarino,
     category: "Naturaleza",
   },
+
   {
     id: 5,
     name: "Tapera de López",
-    shortDescription: "Un rincón histórico rodeado de naturaleza.",
-    image: "/images/tourism/tapera-de-lopez.jpg",
+    shortDescription:
+      "Un rincón histórico rodeado de naturaleza y tranquilidad.",
+    image: taperaDeLopez,
     category: "Historia",
   },
+
   {
     id: 6,
     name: "Punta Rasa",
-    shortDescription: "Paisajes naturales donde se encuentran el río y el mar.",
-    image: "/images/tourism/punta-rasa.jpg",
+    shortDescription:
+      "Un paisaje único donde se encuentran las aguas del Río de la Plata y el mar.",
+    image: puntaRasa,
     category: "Paisaje",
   },
 ];

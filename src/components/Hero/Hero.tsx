@@ -1,14 +1,56 @@
-import { ArrowDown, CalendarDays, MapPin } from "lucide-react";
+import { useEffect, useState } from "react";
+import {
+  ArrowDown,
+  CalendarDays,
+  MapPin,
+} from "lucide-react";
+
+import hero1 from "../../assets/images/hero/hero1.jpeg";
+import hero2 from "../../assets/images/hero/hero2.jpeg";
+import hero3 from "../../assets/images/hero/hero3.jpeg";
 
 import "./Hero.css";
 
 const BOOKING_URL = "https://www.booking.com/";
 
+const heroImages = [hero1, hero2, hero3];
+
 function Hero() {
+  const [currentImage, setCurrentImage] = useState(0);
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setCurrentImage((previousImage) =>
+        previousImage === heroImages.length - 1
+          ? 0
+          : previousImage + 1
+      );
+    }, 5500);
+
+    return () => window.clearInterval(interval);
+  }, []);
+
   return (
     <section className="hero" id="inicio">
+      {/* IMÁGENES DE FONDO */}
+      <div className="hero__backgrounds" aria-hidden="true">
+        {heroImages.map((image, index) => (
+          <div
+            key={image}
+            className={`hero__background ${
+              index === currentImage ? "hero__background--active" : ""
+            }`}
+            style={{
+              backgroundImage: `url(${image})`,
+            }}
+          />
+        ))}
+      </div>
+
+      {/* CAPA OSCURA */}
       <div className="hero__overlay" />
 
+      {/* CONTENIDO */}
       <div className="hero__container container">
         <div className="hero__content fade-up">
           <span className="hero__eyebrow">
@@ -27,7 +69,10 @@ function Hero() {
           </p>
 
           <div className="hero__actions">
-            <a className="button hero__primary-button" href="#alojamientos">
+            <a
+              className="button hero__primary-button"
+              href="#alojamientos"
+            >
               Ver alojamientos
               <ArrowDown size={19} />
             </a>
@@ -62,6 +107,22 @@ function Hero() {
         </div>
       </div>
 
+      {/* INDICADORES DEL SLIDER */}
+      <div className="hero__dots" aria-label="Imágenes destacadas">
+        {heroImages.map((_, index) => (
+          <button
+            key={index}
+            type="button"
+            className={`hero__dot ${
+              index === currentImage ? "hero__dot--active" : ""
+            }`}
+            onClick={() => setCurrentImage(index)}
+            aria-label={`Mostrar imagen ${index + 1}`}
+          />
+        ))}
+      </div>
+
+      {/* SCROLL */}
       <a
         className="hero__scroll"
         href="#presentacion"
