@@ -203,7 +203,7 @@ export const apartments: Apartment[] = [
 
   {
     id: 4,
-    name: "Herminda",
+    name: "casa Nelly",
     slug: "alojamiento-4",
     location: "San Clemente del Tuyú",
     capacity: 5,
